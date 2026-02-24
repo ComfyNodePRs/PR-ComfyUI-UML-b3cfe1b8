@@ -1,0 +1,24 @@
+Capturing execution frames: llm_ollama.json
+  [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+  [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+  [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+  [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+  [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+  [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+  [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+  [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+  [Console-error] TypeError: Cannot convert undefined or null to object
+    at Rectangle.set (<anonymous>)
+    at LGraphGroup.configure (http://127.0.0.1:8188/assets/api-Cllpqoko.js:2:177251)
+    at LGraph.configure (http://127.0.0.1:8188/assets/api-Cllpqoko.js:2:356323)
+    at lr.configure (http://127.0.0.1:8188/assets/dialogService-45wv8NTN.js:177:7908)
+    at ComfyApp.loadGraphData (http://127.0.0.1:8188/assets/dialogService-45wv8NTN.js:177:14361)
+    at async app.loadGraphData (http://127.0.0.1:8188/extensions/ComfyUI-UML/ComfyUI-UML.js:410:16)
+    at async eval (eval at evaluate (:290:30), <anonymous>:3:21)
+    at async <anonymous>:316:30
+  Frame 1 saved (frame_000.jpg, t=0.0s)
+  Validating workflow...
+  Validation failed: InvalidLinkError: No link found in parent graph for id [3] slot [0] model
+    Status: FAILED
+    Error: Workflow validation failed
+    Details: InvalidLinkError: No link found in parent graph for id [3] slot [0] model

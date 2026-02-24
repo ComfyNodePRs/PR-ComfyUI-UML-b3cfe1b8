@@ -1,0 +1,629 @@
+[00:00] Crash dump logging enabled: D:\a\ComfyUI-UML\ComfyUI-UML\comfy-test-logs\UML-0308\windows-cpu\crash_dump.log
+[00:00] 
+[00:00] [1/3] REGISTRATION
+[00:00] ----------------------------------------
+[00:00] [DEBUG] server=None, server_url=http://127.0.0.1:8188, api=None
+[00:00] 
+Connecting to existing server at http://127.0.0.1:8188...
+[00:00] Connecting to existing server at http://127.0.0.1:8188...
+[00:00] Connected to server! (attempt 1, 0.0s)
+[00:00] Checking for import errors in server logs...
+[00:00] No import errors detected
+[00:00] Found 638 registered nodes
+[00:00] [REGISTRATION] PASSED
+[00:00] 
+[00:00] [2/3] INSTANTIATION
+[00:00] ----------------------------------------
+[00:00] [DEBUG] server=<comfy_test.comfyui.server.ExternalComfyUIServer object at 0x000001C12E4C46E0>, server_url=http://127.0.0.1:8188, api=<comfy_test.comfyui.api.ComfyUIAPI object at 0x000001C12E4C4830>
+[00:00] Testing node constructors...
+[00:03] All 4 node(s) instantiated successfully!
+[00:03] [INSTANTIATION] PASSED
+[00:03] 
+[00:03] [3/3] EXECUTION
+[00:03] ----------------------------------------
+[00:03] [DEBUG] server=<comfy_test.comfyui.server.ExternalComfyUIServer object at 0x000001C12E4C46E0>, server_url=http://127.0.0.1:8188, api=<comfy_test.comfyui.api.ComfyUIAPI object at 0x000001C12E4C4830>
+[00:03] CPU runner - will execute 32 workflow(s)
+[00:03] Running 61 workflow(s) (all with videos)...
+[00:03] Starting headless browser...
+[00:04]   Downloading Mesa llvmpipe for Windows...
+[00:08]   Copied opengl32.dll to Chromium dir
+[00:08]   Copied libgallium_wgl.dll to Chromium dir
+[00:08]   Using Mesa llvmpipe (desktop GL) — multithreaded CPU rendering
+[00:08] Capturing execution frames: llm_kroki.json
+[00:09]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:09]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:09]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:10]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:10]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:10]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:10]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[00:10]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:14]   [Console-error] TypeError: Cannot convert undefined or null to object
+    at Rectangle.set (<anonymous>)
+    at LGraphGroup.configure (http://127.0.0.1:8188/assets/api-Cllpqoko.js:2:177251)
+    at LGraph.configure (http://127.0.0.1:8188/assets/api-Cllpqoko.js:2:356323)
+    at lr.configure (http://127.0.0.1:8188/assets/dialogService-45wv8NTN.js:177:7908)
+    at ComfyApp.loadGraphData (http://127.0.0.1:8188/assets/dialogService-45wv8NTN.js:177:14361)
+    at async app.loadGraphData (http://127.0.0.1:8188/extensions/ComfyUI-UML/ComfyUI-UML.js:410:16)
+    at async eval (eval at evaluate (:290:30), <anonymous>:3:21)
+    at async <anonymous>:316:30
+[00:17]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[00:17]   Validating workflow...
+[00:17]   Validation failed: InvalidLinkError: No link found in parent graph for id [3] slot [0] model
+[00:17] Capturing execution frames: llm_ollama.json
+[00:18]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:18]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:18]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:18]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:18]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:18]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:18]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[00:18]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:20]   [Console-error] TypeError: Cannot convert undefined or null to object
+    at Rectangle.set (<anonymous>)
+    at LGraphGroup.configure (http://127.0.0.1:8188/assets/api-Cllpqoko.js:2:177251)
+    at LGraph.configure (http://127.0.0.1:8188/assets/api-Cllpqoko.js:2:356323)
+    at lr.configure (http://127.0.0.1:8188/assets/dialogService-45wv8NTN.js:177:7908)
+    at ComfyApp.loadGraphData (http://127.0.0.1:8188/assets/dialogService-45wv8NTN.js:177:14361)
+    at async app.loadGraphData (http://127.0.0.1:8188/extensions/ComfyUI-UML/ComfyUI-UML.js:410:16)
+    at async eval (eval at evaluate (:290:30), <anonymous>:3:21)
+    at async <anonymous>:316:30
+[00:23]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[00:23]   Validating workflow...
+[00:23]   Validation failed: InvalidLinkError: No link found in parent graph for id [3] slot [0] model
+[00:23]   [3/61] SKIPPED (not in cpu list) uml_actdiag.json
+[00:23] Capturing execution frames: uml_actdiag_cpu.json
+[00:24]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:24]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:24]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:24]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:24]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:24]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:24]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[00:25]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:26]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[00:29]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[00:29]   Validating workflow...
+[00:29]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[00:29]   [5/61] SKIPPED (not in cpu list) uml_all_diagrams.json
+[00:30]   [6/61] SKIPPED (not in cpu list) uml_blockdiag.json
+[00:30] Capturing execution frames: uml_blockdiag_cpu.json
+[00:30]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:30]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:31]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:31]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:31]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:31]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:31]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[00:31]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:32]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[00:35]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[00:35]   Validating workflow...
+[00:35]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[00:36]   [8/61] SKIPPED (not in cpu list) uml_bpmn.json
+[00:36] Capturing execution frames: uml_bpmn_cpu.json
+[00:37]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:37]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:37]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:37]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:37]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:37]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:37]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[00:37]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:38]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[00:42]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[00:42]   Validating workflow...
+[00:42]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+[00:42]   [10/61] SKIPPED (not in cpu list) uml_bytefield.json
+[00:42] Capturing execution frames: uml_bytefield_cpu.json
+[00:43]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:43]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:43]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:43]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:43]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:43]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:43]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[00:43]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:44]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[00:48]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[00:48]   Validating workflow...
+[00:48]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+[00:48]   [12/61] SKIPPED (not in cpu list) uml_c4plantuml.json
+[00:48] Capturing execution frames: uml_c4plantuml_cpu.json
+[00:49]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:49]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:49]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:49]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:49]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:49]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:49]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[00:49]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:50]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[00:54]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[00:54]   Validating workflow...
+[00:54]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[00:54]   [14/61] SKIPPED (not in cpu list) uml_d2.json
+[00:55] Capturing execution frames: uml_d2_cpu.json
+[00:55]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:55]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:55]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:56]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:56]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:56]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:56]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[00:56]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:56]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[01:00]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[01:00]   Validating workflow...
+[01:00]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[01:01]   [16/61] SKIPPED (not in cpu list) uml_dbml.json
+[01:01] Capturing execution frames: uml_dbml_cpu.json
+[01:01]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:01]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:02]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:02]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:02]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:02]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:02]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[01:02]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:03]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[01:06]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[01:06]   Validating workflow...
+[01:06]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+[01:07]   [18/61] SKIPPED (not in cpu list) uml_ditaa.json
+[01:07] Capturing execution frames: uml_ditaa_cpu.json
+[01:08]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:08]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:08]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:08]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:08]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:08]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:08]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[01:08]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:09]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[01:13]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[01:13]   Validating workflow...
+[01:13]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[01:13]   [20/61] SKIPPED (not in cpu list) uml_erd.json
+[01:13] Capturing execution frames: uml_erd_cpu.json
+[01:14]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:14]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:14]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:14]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:14]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:14]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:14]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[01:14]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:15]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[01:19]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[01:19]   Validating workflow...
+[01:19]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[01:19]   [22/61] SKIPPED (not in cpu list) uml_excalidraw.json
+[01:19] Capturing execution frames: uml_excalidraw_cpu.json
+[01:20]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:20]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:20]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:20]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:20]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:20]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:20]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[01:20]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:21]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[01:25]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[01:25]   Validating workflow...
+[01:25]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+[01:25]   [24/61] SKIPPED (not in cpu list) uml_graphviz.json
+[01:25] Capturing execution frames: uml_graphviz_cpu.json
+[01:26]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:26]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:26]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:26]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:26]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:26]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:26]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[01:26]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:27]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[01:31]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[01:31]   Validating workflow...
+[01:31]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[01:31]   [26/61] SKIPPED (not in cpu list) uml_mermaid.json
+[01:31] Capturing execution frames: uml_mermaid_cpu.json
+[01:32]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:32]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:32]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:32]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:32]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:32]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:32]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[01:32]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:33]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[01:37]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[01:37]   Validating workflow...
+[01:37]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[01:37]   [28/61] SKIPPED (not in cpu list) uml_nomnoml.json
+[01:37] Capturing execution frames: uml_nomnoml_cpu.json
+[01:38]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:38]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:38]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:38]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:38]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:38]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:38]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[01:38]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:39]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[01:43]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[01:43]   Validating workflow...
+[01:43]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+[01:44]   [30/61] SKIPPED (not in cpu list) uml_nwdiag.json
+[01:44] Capturing execution frames: uml_nwdiag_cpu.json
+[01:45]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:45]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:45]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:45]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:45]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:45]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:45]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[01:45]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:46]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[01:49]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[01:49]   Validating workflow...
+[01:49]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[01:50]   [32/61] SKIPPED (not in cpu list) uml_packetdiag.json
+[01:50] Capturing execution frames: uml_packetdiag_cpu.json
+[01:51]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:51]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:51]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:51]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:51]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:51]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:51]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[01:51]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:52]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[01:55]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[01:55]   Validating workflow...
+[01:55]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[01:56]   [34/61] SKIPPED (not in cpu list) uml_pikchr.json
+[01:56] Capturing execution frames: uml_pikchr_cpu.json
+[01:57]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:57]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:57]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:57]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:57]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:57]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:57]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[01:57]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[01:58]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[02:01]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[02:01]   Validating workflow...
+[02:01]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+[02:02]   [36/61] SKIPPED (not in cpu list) uml_plantuml.json
+[02:02] Capturing execution frames: uml_plantuml_cpu.json
+[02:03]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:03]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:03]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:03]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:03]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:03]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:03]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[02:03]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:04]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[02:08]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[02:08]   Validating workflow...
+[02:08]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[02:08] Capturing execution frames: uml_quickstart.json
+[02:08]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:08]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:09]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:09]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:09]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:09]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:09]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[02:09]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:10]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[02:11]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[02:14]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[02:14]   Validating workflow...
+[02:14]   Validation failed: InvalidLinkError: No link found in parent graph for id [5] slot [0] kroki_url
+[02:14]   [39/61] SKIPPED (not in cpu list) uml_rackdiag.json
+[02:14] Capturing execution frames: uml_rackdiag_cpu.json
+[02:15]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:15]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:15]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:15]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:15]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:15]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:15]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[02:15]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:16]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[02:16]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[02:20]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[02:20]   Validating workflow...
+[02:20]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[02:20]   [41/61] SKIPPED (not in cpu list) uml_seqdiag.json
+[02:21] Capturing execution frames: uml_seqdiag_cpu.json
+[02:21]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:21]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:21]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:21]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:21]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:22]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:22]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[02:22]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:22]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[02:26]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[02:26]   Validating workflow...
+[02:26]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[02:26] Capturing execution frames: uml_single_node.json
+[02:27]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:27]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:27]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:27]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:27]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:27]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:27]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[02:27]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:28]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[02:29]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[02:32]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[02:32]   Validating workflow...
+[02:32]   Validation failed: InvalidLinkError: No link found in parent graph for id [2] slot [0] kroki_url
+[02:32]   [44/61] SKIPPED (not in cpu list) uml_structurizr.json
+[02:32] Capturing execution frames: uml_structurizr_cpu.json
+[02:33]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:33]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:33]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:33]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:33]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:33]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:33]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[02:34]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:34]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[02:34]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[02:38]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[02:38]   Validating workflow...
+[02:38]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[02:38]   [46/61] SKIPPED (not in cpu list) uml_svgbob.json
+[02:39] Capturing execution frames: uml_svgbob_cpu.json
+[02:39]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:39]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:39]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:39]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:39]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:40]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:40]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[02:40]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:40]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[02:44]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[02:44]   Validating workflow...
+[02:44]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+[02:44]   [48/61] SKIPPED (not in cpu list) uml_symbolator.json
+[02:45] Capturing execution frames: uml_symbolator_cpu.json
+[02:45]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:45]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:46]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:46]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:46]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:46]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:46]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[02:46]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:46]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[02:50]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[02:50]   Validating workflow...
+[02:50]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+[02:51]   [50/61] SKIPPED (not in cpu list) uml_tikz.json
+[02:51] Capturing execution frames: uml_tikz_cpu.json
+[02:51]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:51]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:52]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:52]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:52]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:52]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:52]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[02:52]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:53]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[02:56]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[02:56]   Validating workflow...
+[02:56]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[02:57]   [52/61] SKIPPED (not in cpu list) uml_umlet.json
+[02:57] Capturing execution frames: uml_umlet_cpu.json
+[02:57]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:57]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:58]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:58]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:58]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:58]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:58]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[02:58]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[02:59]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[03:02]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[03:02]   Validating workflow...
+[03:02]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[03:03]   [54/61] SKIPPED (not in cpu list) uml_vega.json
+[03:03] Capturing execution frames: uml_vega_cpu.json
+[03:04]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:04]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:04]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:04]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:04]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:04]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:04]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[03:04]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:05]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[03:09]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[03:09]   Validating workflow...
+[03:09]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[03:09]   [56/61] SKIPPED (not in cpu list) uml_vegalite.json
+[03:09] Capturing execution frames: uml_vegalite_cpu.json
+[03:10]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:10]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:10]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:10]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:10]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:10]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:10]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[03:10]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:11]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[03:15]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[03:15]   Validating workflow...
+[03:15]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[03:15]   [58/61] SKIPPED (not in cpu list) uml_wavedrom.json
+[03:15] Capturing execution frames: uml_wavedrom_cpu.json
+[03:16]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:16]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:16]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:16]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:16]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:16]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:16]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[03:16]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:17]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[03:21]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[03:21]   Validating workflow...
+[03:21]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+[03:21]   [60/61] SKIPPED (not in cpu list) uml_wireviz.json
+[03:21] Capturing execution frames: uml_wireviz_cpu.json
+[03:22]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:22]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:22]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:22]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:22]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:22]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:22]   [Console-warning] [MaskEditor] ComfyApp.open_maskeditor is deprecated. Plugins should migrate to using the command system or direct node context menu integration.
+[03:22]   [Console-error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[03:23]   [Console-error] Failed to load resource: the server responded with a status of 404 ()
+[03:27]   Frame 1 saved (frame_000.jpg, t=0.0s)
+[03:27]   Validating workflow...
+[03:27]   Validation failed: graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+[03:27] Results saved to D:\a\ComfyUI-UML\ComfyUI-UML\comfy-test-logs\UML-0308\windows-cpu\results.json
+[03:27] Saved: D:\a\ComfyUI-UML\ComfyUI-UML\comfy-test-logs\UML-0308\windows-cpu\index.html
+[03:27] 
+windows: FAILED
+[03:27] Error: Workflow execution failed (32 error(s))
+[03:27] Details: llm_kroki.json: Workflow validation failed
+
+Details:
+InvalidLinkError: No link found in parent graph for id [3] slot [0] model
+llm_ollama.json: Workflow validation failed
+
+Details:
+InvalidLinkError: No link found in parent graph for id [3] slot [0] model
+uml_actdiag_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_blockdiag_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_bpmn_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+uml_bytefield_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+uml_c4plantuml_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_d2_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_dbml_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+uml_ditaa_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_erd_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_excalidraw_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+uml_graphviz_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_mermaid_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_nomnoml_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+uml_nwdiag_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_packetdiag_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_pikchr_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+uml_plantuml_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_quickstart.json: Workflow validation failed
+
+Details:
+InvalidLinkError: No link found in parent graph for id [5] slot [0] kroki_url
+uml_rackdiag_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_seqdiag_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_single_node.json: Workflow validation failed
+
+Details:
+InvalidLinkError: No link found in parent graph for id [2] slot [0] kroki_url
+uml_structurizr_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_svgbob_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+uml_symbolator_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+uml_tikz_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_umlet_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_vega_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_vegalite_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}
+uml_wavedrom_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":1},"_meta":{}}
+uml_wireviz_cpu.json: Workflow validation failed
+
+Details:
+graphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {"inputs":{"UNKNOWN":0},"_meta":{}}

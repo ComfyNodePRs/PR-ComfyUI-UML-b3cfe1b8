@@ -1,0 +1,796 @@
+{
+  "timestamp": "2026-02-24T03:11:08.014469+00:00",
+  "platform": "macos",
+  "hardware": {
+    "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+    "cpu": "arm"
+  },
+  "commit_hash": "f04bfdfbf640ebf1e02caf06a6eeb471a8dc17a5",
+  "success": false,
+  "summary": {
+    "total": 61,
+    "passed": 0,
+    "failed": 32
+  },
+  "workflows": [
+    {
+      "name": "llm_kroki",
+      "status": "fail",
+      "duration_seconds": 6.75,
+      "error": "Workflow validation failed\n\nDetails:\nInvalidLinkError: No link found in parent graph for id [3] slot [0] model",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.78,
+          "avg": 3.75
+        },
+        "total_ram_gb": 7.0,
+        "samples": 7
+      }
+    },
+    {
+      "name": "llm_ollama",
+      "status": "fail",
+      "duration_seconds": 5.82,
+      "error": "Workflow validation failed\n\nDetails:\nInvalidLinkError: No link found in parent graph for id [3] slot [0] model",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.73,
+          "avg": 3.72
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_actdiag",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_actdiag_cpu",
+      "status": "fail",
+      "duration_seconds": 5.66,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.72,
+          "avg": 3.7
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_all_diagrams",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_blockdiag",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_blockdiag_cpu",
+      "status": "fail",
+      "duration_seconds": 5.31,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.69,
+          "avg": 3.64
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_bpmn",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_bpmn_cpu",
+      "status": "fail",
+      "duration_seconds": 5.09,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.71,
+          "avg": 3.68
+        },
+        "total_ram_gb": 7.0,
+        "samples": 5
+      }
+    },
+    {
+      "name": "uml_bytefield",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_bytefield_cpu",
+      "status": "fail",
+      "duration_seconds": 5.5,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.72,
+          "avg": 3.7
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_c4plantuml",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_c4plantuml_cpu",
+      "status": "fail",
+      "duration_seconds": 5.63,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.72,
+          "avg": 3.7
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_d2",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_d2_cpu",
+      "status": "fail",
+      "duration_seconds": 5.49,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.71,
+          "avg": 3.69
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_dbml",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_dbml_cpu",
+      "status": "fail",
+      "duration_seconds": 4.97,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.7,
+          "avg": 3.67
+        },
+        "total_ram_gb": 7.0,
+        "samples": 5
+      }
+    },
+    {
+      "name": "uml_ditaa",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_ditaa_cpu",
+      "status": "fail",
+      "duration_seconds": 5.59,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.72,
+          "avg": 3.7
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_erd",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_erd_cpu",
+      "status": "fail",
+      "duration_seconds": 5.6,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.71,
+          "avg": 3.68
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_excalidraw",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_excalidraw_cpu",
+      "status": "fail",
+      "duration_seconds": 5.16,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.71,
+          "avg": 3.7
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_graphviz",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_graphviz_cpu",
+      "status": "fail",
+      "duration_seconds": 5.53,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.71,
+          "avg": 3.69
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_mermaid",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_mermaid_cpu",
+      "status": "fail",
+      "duration_seconds": 5.21,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.69,
+          "avg": 3.68
+        },
+        "total_ram_gb": 7.0,
+        "samples": 5
+      }
+    },
+    {
+      "name": "uml_nomnoml",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_nomnoml_cpu",
+      "status": "fail",
+      "duration_seconds": 5.06,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.71,
+          "avg": 3.65
+        },
+        "total_ram_gb": 7.0,
+        "samples": 5
+      }
+    },
+    {
+      "name": "uml_nwdiag",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_nwdiag_cpu",
+      "status": "fail",
+      "duration_seconds": 5.02,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.71,
+          "avg": 3.69
+        },
+        "total_ram_gb": 7.0,
+        "samples": 5
+      }
+    },
+    {
+      "name": "uml_packetdiag",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_packetdiag_cpu",
+      "status": "fail",
+      "duration_seconds": 5.15,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.7,
+          "avg": 3.65
+        },
+        "total_ram_gb": 7.0,
+        "samples": 5
+      }
+    },
+    {
+      "name": "uml_pikchr",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_pikchr_cpu",
+      "status": "fail",
+      "duration_seconds": 5.11,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.71,
+          "avg": 3.68
+        },
+        "total_ram_gb": 7.0,
+        "samples": 5
+      }
+    },
+    {
+      "name": "uml_plantuml",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_plantuml_cpu",
+      "status": "fail",
+      "duration_seconds": 5.22,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.7,
+          "avg": 3.67
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_quickstart",
+      "status": "fail",
+      "duration_seconds": 4.92,
+      "error": "Workflow validation failed\n\nDetails:\nInvalidLinkError: No link found in parent graph for id [5] slot [0] kroki_url",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.71,
+          "avg": 3.7
+        },
+        "total_ram_gb": 7.0,
+        "samples": 5
+      }
+    },
+    {
+      "name": "uml_rackdiag",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_rackdiag_cpu",
+      "status": "fail",
+      "duration_seconds": 5.3,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.7,
+          "avg": 3.69
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_seqdiag",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_seqdiag_cpu",
+      "status": "fail",
+      "duration_seconds": 5.14,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.7,
+          "avg": 3.68
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_single_node",
+      "status": "fail",
+      "duration_seconds": 4.85,
+      "error": "Workflow validation failed\n\nDetails:\nInvalidLinkError: No link found in parent graph for id [2] slot [0] kroki_url",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.7,
+          "avg": 3.69
+        },
+        "total_ram_gb": 7.0,
+        "samples": 5
+      }
+    },
+    {
+      "name": "uml_structurizr",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_structurizr_cpu",
+      "status": "fail",
+      "duration_seconds": 4.99,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.7,
+          "avg": 3.68
+        },
+        "total_ram_gb": 7.0,
+        "samples": 5
+      }
+    },
+    {
+      "name": "uml_svgbob",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_svgbob_cpu",
+      "status": "fail",
+      "duration_seconds": 5.77,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.7,
+          "avg": 3.66
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_symbolator",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_symbolator_cpu",
+      "status": "fail",
+      "duration_seconds": 4.93,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.7,
+          "avg": 3.68
+        },
+        "total_ram_gb": 7.0,
+        "samples": 5
+      }
+    },
+    {
+      "name": "uml_tikz",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_tikz_cpu",
+      "status": "fail",
+      "duration_seconds": 4.87,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.7,
+          "avg": 3.68
+        },
+        "total_ram_gb": 7.0,
+        "samples": 5
+      }
+    },
+    {
+      "name": "uml_umlet",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_umlet_cpu",
+      "status": "fail",
+      "duration_seconds": 5.8,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.7,
+          "avg": 3.66
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_vega",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_vega_cpu",
+      "status": "fail",
+      "duration_seconds": 5.14,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.69,
+          "avg": 3.67
+        },
+        "total_ram_gb": 7.0,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_vegalite",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_vegalite_cpu",
+      "status": "fail",
+      "duration_seconds": 5.17,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.69,
+          "avg": 3.67
+        },
+        "total_ram_gb": 7.0,
+        "samples": 5
+      }
+    },
+    {
+      "name": "uml_wavedrom",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_wavedrom_cpu",
+      "status": "fail",
+      "duration_seconds": 5.15,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.69,
+          "avg": 3.67
+        },
+        "total_ram_gb": 7.0,
+        "samples": 5
+      }
+    },
+    {
+      "name": "uml_wireviz",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_wireviz_cpu",
+      "status": "fail",
+      "duration_seconds": 5.06,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+        "cpu": "arm"
+      },
+      "resources": {
+        "ram": {
+          "peak": 3.69,
+          "avg": 3.67
+        },
+        "total_ram_gb": 7.0,
+        "samples": 5
+      }
+    }
+  ]
+}

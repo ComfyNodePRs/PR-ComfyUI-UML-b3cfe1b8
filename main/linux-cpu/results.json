@@ -1,0 +1,796 @@
+{
+  "timestamp": "2026-02-24T03:12:40.608147+00:00",
+  "platform": "linux",
+  "hardware": {
+    "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+    "cpu": "AMD EPYC 7763 64-Core Processor"
+  },
+  "commit_hash": "f04bfdfbf640ebf1e02caf06a6eeb471a8dc17a5",
+  "success": false,
+  "summary": {
+    "total": 61,
+    "passed": 0,
+    "failed": 32
+  },
+  "workflows": [
+    {
+      "name": "llm_kroki",
+      "status": "fail",
+      "duration_seconds": 5.72,
+      "error": "Workflow validation failed\n\nDetails:\nInvalidLinkError: No link found in parent graph for id [3] slot [0] model",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.19,
+          "avg": 2.12
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "llm_ollama",
+      "status": "fail",
+      "duration_seconds": 5.91,
+      "error": "Workflow validation failed\n\nDetails:\nInvalidLinkError: No link found in parent graph for id [3] slot [0] model",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.28,
+          "avg": 2.25
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_actdiag",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_actdiag_cpu",
+      "status": "fail",
+      "duration_seconds": 5.61,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.3,
+          "avg": 2.28
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_all_diagrams",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_blockdiag",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_blockdiag_cpu",
+      "status": "fail",
+      "duration_seconds": 5.51,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.31,
+          "avg": 2.29
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_bpmn",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_bpmn_cpu",
+      "status": "fail",
+      "duration_seconds": 5.61,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.31,
+          "avg": 2.29
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_bytefield",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_bytefield_cpu",
+      "status": "fail",
+      "duration_seconds": 5.51,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.31,
+          "avg": 2.27
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_c4plantuml",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_c4plantuml_cpu",
+      "status": "fail",
+      "duration_seconds": 5.51,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.32,
+          "avg": 2.3
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_d2",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_d2_cpu",
+      "status": "fail",
+      "duration_seconds": 5.31,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.35,
+          "avg": 2.33
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_dbml",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_dbml_cpu",
+      "status": "fail",
+      "duration_seconds": 5.31,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.38,
+          "avg": 2.35
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_ditaa",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_ditaa_cpu",
+      "status": "fail",
+      "duration_seconds": 5.31,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.35,
+          "avg": 2.32
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_erd",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_erd_cpu",
+      "status": "fail",
+      "duration_seconds": 5.21,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.32,
+          "avg": 2.31
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_excalidraw",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_excalidraw_cpu",
+      "status": "fail",
+      "duration_seconds": 5.31,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.37,
+          "avg": 2.35
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_graphviz",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_graphviz_cpu",
+      "status": "fail",
+      "duration_seconds": 5.61,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.35,
+          "avg": 2.32
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_mermaid",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_mermaid_cpu",
+      "status": "fail",
+      "duration_seconds": 5.51,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.32,
+          "avg": 2.31
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_nomnoml",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_nomnoml_cpu",
+      "status": "fail",
+      "duration_seconds": 5.51,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.35,
+          "avg": 2.32
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_nwdiag",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_nwdiag_cpu",
+      "status": "fail",
+      "duration_seconds": 5.51,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.32,
+          "avg": 2.3
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_packetdiag",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_packetdiag_cpu",
+      "status": "fail",
+      "duration_seconds": 5.51,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.32,
+          "avg": 2.3
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_pikchr",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_pikchr_cpu",
+      "status": "fail",
+      "duration_seconds": 5.61,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.31,
+          "avg": 2.31
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_plantuml",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_plantuml_cpu",
+      "status": "fail",
+      "duration_seconds": 5.61,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.32,
+          "avg": 2.31
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_quickstart",
+      "status": "fail",
+      "duration_seconds": 5.61,
+      "error": "Workflow validation failed\n\nDetails:\nInvalidLinkError: No link found in parent graph for id [5] slot [0] kroki_url",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.36,
+          "avg": 2.32
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_rackdiag",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_rackdiag_cpu",
+      "status": "fail",
+      "duration_seconds": 5.41,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.35,
+          "avg": 2.33
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_seqdiag",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_seqdiag_cpu",
+      "status": "fail",
+      "duration_seconds": 5.71,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.34,
+          "avg": 2.32
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_single_node",
+      "status": "fail",
+      "duration_seconds": 5.21,
+      "error": "Workflow validation failed\n\nDetails:\nInvalidLinkError: No link found in parent graph for id [2] slot [0] kroki_url",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.36,
+          "avg": 2.34
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_structurizr",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_structurizr_cpu",
+      "status": "fail",
+      "duration_seconds": 5.61,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.37,
+          "avg": 2.35
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_svgbob",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_svgbob_cpu",
+      "status": "fail",
+      "duration_seconds": 5.81,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.36,
+          "avg": 2.35
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_symbolator",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_symbolator_cpu",
+      "status": "fail",
+      "duration_seconds": 5.51,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.38,
+          "avg": 2.35
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_tikz",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_tikz_cpu",
+      "status": "fail",
+      "duration_seconds": 5.51,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.37,
+          "avg": 2.36
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_umlet",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_umlet_cpu",
+      "status": "fail",
+      "duration_seconds": 5.61,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.37,
+          "avg": 2.34
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_vega",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_vega_cpu",
+      "status": "fail",
+      "duration_seconds": 5.21,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.39,
+          "avg": 2.37
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_vegalite",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_vegalite_cpu",
+      "status": "fail",
+      "duration_seconds": 5.21,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.35,
+          "avg": 2.34
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_wavedrom",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_wavedrom_cpu",
+      "status": "fail",
+      "duration_seconds": 5.51,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":1},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.38,
+          "avg": 2.35
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    },
+    {
+      "name": "uml_wireviz",
+      "status": "skipped",
+      "duration_seconds": 0,
+      "error": "Not configured for CPU runner",
+      "hardware": null
+    },
+    {
+      "name": "uml_wireviz_cpu",
+      "status": "fail",
+      "duration_seconds": 5.51,
+      "error": "Workflow validation failed\n\nDetails:\ngraphToPrompt produced nodes without class_type: graphToPrompt: 1 nodes, missing class_type: [1], sample: {\"inputs\":{\"UNKNOWN\":0},\"_meta\":{}}",
+      "hardware": {
+        "os": "Linux-6.11.0-1018-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 7763 64-Core Processor"
+      },
+      "resources": {
+        "ram": {
+          "peak": 2.36,
+          "avg": 2.35
+        },
+        "total_ram_gb": 15.6,
+        "samples": 6
+      }
+    }
+  ]
+}
